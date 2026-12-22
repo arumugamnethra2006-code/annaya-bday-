@@ -1,256 +1,124 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>For Annayaaaa ♡</title>
-
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --pink: #f4cbd5;
-  --rose: #d98fa5;
-  --cream: #fffaf3;
-  --lavender: #e8def5;
-  --ink: #55444e;
-  --soft: #fff1f4;
+  --pink:#f4cbd5;
+  --rose:#d98fa5;
+  --cream:#fffaf3;
+  --lavender:#e8def5;
+  --ink:#55444e;
 }
-
-* { box-sizing: border-box; }
-
-html { scroll-behavior: smooth; }
-
-body {
-  margin: 0;
-  background: var(--cream);
-  color: var(--ink);
-  font-family: 'DM Sans', sans-serif;
-  line-height: 1.7;
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--cream);color:var(--ink);
+  font-family:'DM Sans',sans-serif;line-height:1.7;
 }
-
-h1, h2, h3 {
-  font-family: 'Playfair Display', serif;
-  font-weight: 500;
-  line-height: 1.25;
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500;line-height:1.25}
+h1{font-size:clamp(2.8rem,8vw,5.5rem)}
+h2{font-size:clamp(2rem,5vw,3rem)}
+p{max-width:720px}
+nav{
+  position:sticky;top:0;z-index:10;
+  background:rgba(255,250,243,.95);
+  backdrop-filter:blur(10px);padding:12px;
+  display:flex;justify-content:center;flex-wrap:wrap;gap:18px;
+  border-bottom:1px solid #f3e2e5;
 }
-
-h1 { font-size: clamp(2.8rem, 8vw, 5.5rem); }
-h2 { font-size: clamp(2rem, 5vw, 3rem); }
-
-p { max-width: 720px; }
-
-nav {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  background: rgba(255,250,243,.93);
-  backdrop-filter: blur(10px);
-  padding: 12px 16px;
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 18px;
-  border-bottom: 1px solid #f3e2e5;
+nav a{color:var(--ink);text-decoration:none;font-size:.85rem}
+nav a:hover{color:var(--rose)}
+section{padding:85px 22px;text-align:center}
+.container{width:min(900px,100%);margin:auto}
+.eyebrow{
+  text-transform:uppercase;letter-spacing:3px;
+  color:#b77b91;font-size:.75rem;font-weight:700;
 }
-
-nav a {
-  color: var(--ink);
-  text-decoration: none;
-  font-size: .85rem;
+.hero{
+  min-height:90vh;display:grid;place-items:center;padding:70px 22px;
+  background:radial-gradient(circle at 15% 20%,#fce3e9,transparent 32%),
+  radial-gradient(circle at 85% 75%,#e9e0f7,transparent 35%),var(--cream);
 }
-
-nav a:hover { color: var(--rose); }
-
-section {
-  padding: 85px 22px;
-  text-align: center;
+.hero-content{max-width:760px}
+.hero h1{margin:15px 0}
+.hero p{margin:18px auto;font-size:1.05rem}
+button{
+  border:0;border-radius:30px;background:var(--rose);color:white;
+  padding:13px 24px;margin:8px;font-family:inherit;
+  font-size:.95rem;cursor:pointer;transition:.2s;
 }
-
-.container {
-  width: min(900px, 100%);
-  margin: auto;
+button:hover{transform:translateY(-3px);background:#c77993}
+.soft-button{background:#eee4f6;color:#65516f}
+.soft-button:hover{background:#dfd0ed}
+.card{
+  background:white;border:1px solid #f3e1e7;border-radius:22px;
+  padding:28px;margin:22px auto;
+  box-shadow:0 8px 25px rgba(120,75,95,.06);text-align:left;
 }
-
-.eyebrow {
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  color: #b77b91;
-  font-size: .75rem;
-  font-weight: 700;
+.pink-section{background:#fff0f3}
+.lavender-section{background:#f4effa}
+.story-line{
+  border-left:3px solid var(--pink);padding:5px 0 5px 20px;
+  margin:25px auto;text-align:left;max-width:650px;
 }
-
-.hero {
-  min-height: 90vh;
-  display: grid;
-  place-items: center;
-  padding: 70px 22px;
-  background:
-    radial-gradient(circle at 15% 20%, #fce3e9, transparent 32%),
-    radial-gradient(circle at 85% 75%, #e9e0f7, transparent 35%),
-    var(--cream);
+.memory-grid{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:25px;margin-top:35px;
 }
-
-.hero-content { max-width: 760px; }
-
-.hero h1 { margin: 15px 0; }
-
-.hero p {
-  margin: 18px auto;
-  font-size: 1.05rem;
+.memory-card{
+  background:white;padding:14px 14px 22px;border-radius:5px;
+  box-shadow:0 7px 25px rgba(80,50,65,.12);transform:rotate(-2deg);
 }
-
-button {
-  border: 0;
-  border-radius: 30px;
-  background: var(--rose);
-  color: white;
-  padding: 13px 24px;
-  margin: 8px;
-  font-family: inherit;
-  font-size: .95rem;
-  cursor: pointer;
-  transition: .2s;
+.memory-card:nth-child(2){transform:rotate(2deg)}
+.memory-card img{
+  display:block;width:100%;aspect-ratio:4/5;object-fit:cover;
+  background:#f7e8ed;
 }
-
-button:hover {
-  transform: translateY(-3px);
-  background: #c77993;
+.memory-card p{
+  font-family:'Playfair Display',serif;font-size:1.1rem;
+  margin:15px auto 0;text-align:center;
 }
-
-.soft-button {
-  background: #eee4f6;
-  color: #65516f;
+.question{
+  background:white;border-radius:20px;padding:25px 18px;
+  margin:20px auto;max-width:650px;
+  box-shadow:0 5px 20px rgba(80,50,65,.06);
 }
-
-.soft-button:hover { background: #dfd0ed; }
-
-.card {
-  background: white;
-  border: 1px solid #f3e1e7;
-  border-radius: 22px;
-  padding: 28px;
-  margin: 22px auto;
-  box-shadow: 0 8px 25px rgba(120,75,95,.06);
-  text-align: left;
+.question h3{font-size:1.5rem}
+.answer{min-height:30px;color:#b66f8a;font-weight:700;margin-top:12px}
+.letter{
+  display:none;background:white;border-radius:18px;padding:24px;
+  margin:15px auto;max-width:650px;text-align:left;
+  border:1px dashed #dba5b7;
 }
-
-.pink-section { background: #fff0f3; }
-.lavender-section { background: #f4effa; }
-
-.story-line {
-  border-left: 3px solid var(--pink);
-  padding: 5px 0 5px 20px;
-  margin: 25px auto;
-  text-align: left;
-  max-width: 650px;
+.letter.show{display:block}
+.promise{
+  background:white;border-radius:24px;padding:30px;
+  margin:25px auto;max-width:700px;
 }
-
-.memory-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 25px;
-  margin-top: 35px;
+.final-section{
+  background:linear-gradient(145deg,#fce4eb,#eee5f8);
+  padding:110px 22px;
 }
-
-.memory-card {
-  background: white;
-  padding: 14px 14px 22px;
-  border-radius: 5px;
-  box-shadow: 0 7px 25px rgba(80,50,65,.12);
-  transform: rotate(-2deg);
+.final-section h1{color:#a85f7c}
+.heart{
+  position:fixed;bottom:-30px;pointer-events:none;
+  animation:floatUp 4s linear forwards;z-index:20;
 }
-
-.memory-card:nth-child(2) { transform: rotate(2deg); }
-
-.memory-card img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  background: #f7e8ed;
+@keyframes floatUp{
+  to{transform:translateY(-110vh) rotate(25deg);opacity:0}
 }
-
-.memory-card p {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.1rem;
-  margin: 15px auto 0;
-  text-align: center;
-}
-
-.question {
-  background: white;
-  border-radius: 20px;
-  padding: 25px 18px;
-  margin: 20px auto;
-  max-width: 650px;
-  box-shadow: 0 5px 20px rgba(80,50,65,.06);
-}
-
-.question h3 { font-size: 1.5rem; }
-
-.answer {
-  min-height: 30px;
-  color: #b66f8a;
-  font-weight: 700;
-  margin-top: 12px;
-}
-
-.letter {
-  display: none;
-  background: white;
-  border-radius: 18px;
-  padding: 24px;
-  margin: 15px auto;
-  max-width: 650px;
-  text-align: left;
-  border: 1px dashed #dba5b7;
-}
-
-.letter.show { display: block; }
-
-.promise {
-  background: #fff;
-  border-radius: 24px;
-  padding: 30px;
-  margin: 25px auto;
-  max-width: 700px;
-}
-
-.final-section {
-  background: linear-gradient(145deg, #fce4eb, #eee5f8);
-  padding: 110px 22px;
-}
-
-.final-section h1 { color: #a85f7c; }
-
-.heart {
-  position: fixed;
-  bottom: -30px;
-  pointer-events: none;
-  animation: floatUp 4s linear forwards;
-  z-index: 20;
-}
-
-@keyframes floatUp {
-  to {
-    transform: translateY(-110vh) rotate(25deg);
-    opacity: 0;
-  }
-}
-
-footer {
-  text-align: center;
-  padding: 25px;
-  font-size: .8rem;
-  color: #987d8b;
-}
-
-@media(max-width: 600px) {
-  section { padding: 65px 17px; }
-  .memory-grid { grid-template-columns: 1fr; }
-  .memory-card { max-width: 340px; margin: auto; }
-  nav { gap: 12px; }
+footer{text-align:center;padding:25px;font-size:.8rem;color:#987d8b}
+@media(max-width:600px){
+  section{padding:65px 17px}
+  .memory-grid{grid-template-columns:1fr}
+  .memory-card{max-width:340px;margin:auto}
+  nav{gap:12px}
 }
 </style>
 </head>
@@ -258,405 +126,254 @@ footer {
 <body>
 
 <nav>
-  <a href="#home">Home</a>
-  <a href="#story">Our Story</a>
-  <a href="#memories">Memories</a>
-  <a href="#chaos">Our Chaos</a>
-  <a href="#games">Games</a>
-  <a href="#letters">Letters</a>
+<a href="#home">Home</a>
+<a href="#story">Our Story</a>
+<a href="#memories">Memories</a>
+<a href="#chaos">Our Chaos</a>
+<a href="#games">Games</a>
+<a href="#letters">Letters</a>
 </nav>
 
-<!-- WELCOME -->
 <section class="hero" id="home">
-  <div class="hero-content">
-    <p class="eyebrow">A tiny little surprise for someone special</p>
-    <h1>Hey, Annayaaaa! ♡</h1>
-    <p>
-      This little corner of the internet is all yours.
-      A collection of our chaos, laughter, memories and
-      all the things I don't always say out loud.
-    </p>
-    <p>Ready to enter our little world?</p>
-    <button onclick="startSurprise()">Open your surprise ♡</button>
-  </div>
+<div class="hero-content">
+<p class="eyebrow">A tiny little surprise for someone special</p>
+<h1>Hey, Annayaaaa! ♡</h1>
+<p>This little corner of the internet is all yours. A collection of our chaos, laughter, memories and all the things I don't always say out loud.</p>
+<p>Ready to enter our little world?</p>
+<button onclick="startSurprise()">Open your surprise ♡</button>
+</div>
 </section>
 
-<!-- OUR STORY -->
 <section id="story">
-  <div class="container">
-    <p class="eyebrow">Where it all began</p>
-    <h2>From RRC to us ♡</h2>
-
-    <div class="card">
-      <p>
-        Who knew that one club would bring me someone who would
-        become such an important part of my everyday life?
-      </p>
-      <p>
-        We started with club activities, helping each other,
-        planning things and running around. Slowly, somewhere
-        between all that work, we became us.
-      </p>
-      <p>
-        I initially thought we would just be close because of
-        club work. I never expected to find a friendship like this.
-      </p>
-      <p>
-        You made everything feel easier. Even when I moved from
-        another club, you never made me feel like an outsider.
-        I'll always remember that.
-      </p>
-    </div>
-
-    <div class="story-line">
-      <strong>First impression:</strong>
-      You were so open. I felt like I could ask you for help
-      and actually be myself around you.
-    </div>
-
-    <div class="story-line">
-      <strong>Then came the planning:</strong>
-      From helping with activities to being president and
-      vice-president, we somehow became a team.
-    </div>
-
-    <div class="story-line">
-      <strong>And now:</strong>
-      You're my cute troublemaker, my chaos, my Annayaaa
-      and my kanmani.
-    </div>
-  </div>
+<div class="container">
+<p class="eyebrow">Where it all began</p>
+<h2>From RRC to us ♡</h2>
+<div class="card">
+<p>Who knew that one club would bring me someone who would become such an important part of my everyday life?</p>
+<p>We started with club activities, helping each other, planning things and running around. Slowly, somewhere between all that work, we became us.</p>
+<p>I initially thought we would just be close because of club work. I never expected to find a friendship like this.</p>
+<p>You made everything feel easier. Even when I moved from another club, you never made me feel like an outsider. I'll always remember that.</p>
+</div>
+<div class="story-line"><strong>First impression:</strong> You were so open. I felt like I could ask you for help and actually be myself around you.</div>
+<div class="story-line"><strong>Then came the planning:</strong> From helping with activities to being president and vice-president, we somehow became a team.</div>
+<div class="story-line"><strong>And now:</strong> You're my cute troublemaker, my chaos, my Annayaaa and my kanmani.</div>
+</div>
 </section>
 
-<!-- MEMORIES -->
 <section class="pink-section" id="memories">
-  <div class="container">
-    <p class="eyebrow">Little moments, big memories</p>
-    <h2>Our favourite pictures ♡</h2>
-    <p>
-      Two pictures, a million memories and one friendship
-      I wouldn't exchange for anything.
-    </p>
-
-    <div class="memory-grid">
-
-      <!-- PHOTO 1 -->
-      <div class="memory-card">
-        <img src="annaya1.jpg" alt="Our favourite memory together">
-        <p>Our little world ♡</p>
-      </div>
-
-      <!-- PHOTO 2 -->
-      <div class="memory-card">
-        <img src="annaya2.jpg" alt="My favourite person and my favourite chaos">
-        <p>My favourite person, my favourite chaos ♡</p>
-      </div>
-
-    </div>
-
-    <div class="card">
-      <p>
-        If I could relive one moment, it would be the day we
-        clicked pictures during our first club activity
-        in our coat suits.
-      </p>
-      <p>
-        And that ribbon you tied on my shirt and the way
-        you helped me? I remember those little things too.
-      </p>
-    </div>
-  </div>
+<div class="container">
+<p class="eyebrow">Little moments, big memories</p>
+<h2>Our favourite pictures ♡</h2>
+<p>Two pictures, a million memories and one friendship I wouldn't exchange for anything.</p>
+<div class="memory-grid">
+<div class="memory-card">
+<img src="annaya1.jpg" alt="Our favourite memory together">
+<p>Our little world ♡</p>
+</div>
+<div class="memory-card">
+<img src="annaya2.jpg" alt="My favourite person and my favourite chaos">
+<p>My favourite person, my favourite chaos ♡</p>
+</div>
+</div>
+<div class="card">
+<p>If I could relive one moment, it would be the day we clicked pictures during our first club activity in our coat suits.</p>
+<p>And that ribbon you tied on my shirt and the way you helped me? I remember those little things too.</p>
+</div>
+</div>
 </section>
 
-<!-- CHAOS -->
 <section id="chaos">
-  <div class="container">
-    <p class="eyebrow">The incidents we will never forget</p>
-    <h2>Our everyday chaos 😂</h2>
-
-    <div class="card">
-      <h3>The staircase incident</h3>
-      <p>
-        Two knee-pain patients running around for club work.
-        And you pulling me up the stairs like we had somewhere
-        extremely important to be!
-      </p>
-      <p>
-        "Saravanan mutti valikithu, enala era mudiyathu!"
-      </p>
-      <p>
-        We were both in pain and still somehow had so much
-        work to finish. What a team. 😭
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Meeting the club in-charge</h3>
-      <p>
-        Especially when you miss something or do something
-        funny and everyone starts smiling. We don't even
-        need to say anything. One look is enough.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Freshly served hot tea ☕</h3>
-      <p>
-        Almost everything in the club becomes our joke.
-        The gossip, the discussions and the hot tea freshly
-        served. There's always something to talk about.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Your unlimited energy</h3>
-      <p>
-        You are full of energy every day, every moment.
-        I honestly don't know where you get it from.
-        Please share some with me. 😂
-      </p>
-    </div>
-  </div>
+<div class="container">
+<p class="eyebrow">The incidents we will never forget</p>
+<h2>Our everyday chaos 😂</h2>
+<div class="card">
+<h3>The staircase incident</h3>
+<p>Two knee-pain patients running around for club work. And you pulling me up the stairs like we had somewhere extremely important to be!</p>
+<p>"Saravanan mutti valikithu, enala era mudiyathu!"</p>
+<p>We were both in pain and still somehow had so much work to finish. What a team. 😭</p>
+</div>
+<div class="card">
+<h3>Meeting the club in-charge</h3>
+<p>Especially when you miss something or do something funny and everyone starts smiling. We don't even need to say anything. One look is enough.</p>
+</div>
+<div class="card">
+<h3>Freshly served hot tea ☕</h3>
+<p>Almost everything in the club becomes our joke. The gossip, the discussions and the hot tea freshly served. There's always something to talk about.</p>
+</div>
+<div class="card">
+<h3>Your unlimited energy</h3>
+<p>You are full of energy every day, every moment. I honestly don't know where you get it from. Please share some with me. 😂</p>
+</div>
+</div>
 </section>
 
-<!-- APPRECIATION -->
 <section class="lavender-section">
-  <div class="container">
-    <p class="eyebrow">Things I hope you know</p>
-    <h2>Why you are so special to me</h2>
-
-    <div class="card">
-      <p>♡ Your kindness, even towards people you barely know.</p>
-      <p>♡ The way you comfort people and make them feel safe.</p>
-      <p>♡ Your bold attitude and the strong girl inside you.</p>
-      <p>♡ The way you still get excited when you see your favourite things.</p>
-      <p>♡ Your hugs, kisses and the way you make me laugh.</p>
-      <p>♡ Your presence, especially on my bad days.</p>
-      <p>♡ The way you tell me it will all be okay.</p>
-    </div>
-
-    <div class="card">
-      <p>
-        I wish you would realise that you are already enough.
-        You don't have to keep proving to everyone that you
-        can do everything.
-      </p>
-      <p>
-        You are perfect in your own way, Annaya.
-        Please don't forget that.
-      </p>
-    </div>
-  </div>
+<div class="container">
+<p class="eyebrow">Things I hope you know</p>
+<h2>Why you are so special to me</h2>
+<div class="card">
+<p>♡ Your kindness, even towards people you barely know.</p>
+<p>♡ The way you comfort people and make them feel safe.</p>
+<p>♡ Your bold attitude and the strong girl inside you.</p>
+<p>♡ The way you still get excited when you see your favourite things.</p>
+<p>♡ Your hugs, kisses and the way you make me laugh.</p>
+<p>♡ Your presence, especially on my bad days.</p>
+<p>♡ The way you tell me it will all be okay.</p>
+</div>
+<div class="card">
+<p>I wish you would realise that you are already enough. You don't have to keep proving to everyone that you can do everything.</p>
+<p>You are perfect in your own way, Annaya. Please don't forget that.</p>
+</div>
+</div>
 </section>
 
-<!-- GAMES -->
 <section id="games">
-  <div class="container">
-    <p class="eyebrow">Let's test our friendship</p>
-    <h2>Some very important questions 😂</h2>
+<div class="container">
+<p class="eyebrow">Let's test our friendship</p>
+<h2>Some very important questions 😂</h2>
 
-    <div class="question">
-      <h3>Do you love me?</h3>
-      <button onclick="answer('love','Yes')">Yes</button>
-      <button class="soft-button" onclick="answer('love','Obviously')">Obviously!</button>
-      <div class="answer" id="love"></div>
-    </div>
+<div class="question">
+<h3>Do you love me?</h3>
+<button onclick="answer('love')">Yes</button>
+<button class="soft-button" onclick="answer('love')">Obviously!</button>
+<div class="answer" id="love"></div>
+</div>
 
-    <div class="question">
-      <h3>How much do you hate me?</h3>
-      <button onclick="answer('hate','A little')">A little</button>
-      <button class="soft-button" onclick="answer('hate','A lot')">A lot</button>
-      <div class="answer" id="hate"></div>
-    </div>
+<div class="question">
+<h3>How much do you hate me?</h3>
+<button onclick="answer('hate')">A little</button>
+<button class="soft-button" onclick="answer('hate')">A lot</button>
+<div class="answer" id="hate"></div>
+</div>
 
-    <div class="question">
-      <h3>Who is more dramatic?</h3>
-      <button onclick="answer('dramatic','You')">You</button>
-      <button class="soft-button" onclick="answer('dramatic','Me')">Me</button>
-      <div class="answer" id="dramatic"></div>
-    </div>
+<div class="question">
+<h3>Who is more dramatic?</h3>
+<button onclick="answer('dramatic')">You</button>
+<button class="soft-button" onclick="answer('dramatic')">Me</button>
+<div class="answer" id="dramatic"></div>
+</div>
 
-    <div class="question">
-      <h3>Who starts all the trouble?</h3>
-      <button onclick="answer('trouble','Annaya')">Annaya</button>
-      <button class="soft-button" onclick="answer('trouble','Ney')">Ney</button>
-      <div class="answer" id="trouble"></div>
-    </div>
+<div class="question">
+<h3>Who starts all the trouble?</h3>
+<button onclick="answer('trouble')">Annaya</button>
+<button class="soft-button" onclick="answer('trouble')">Ney</button>
+<div class="answer" id="trouble"></div>
+</div>
 
-    <div class="question">
-      <h3>Who loves whom more?</h3>
-      <button onclick="answer('more','Annaya')">Annaya</button>
-      <button class="soft-button" onclick="answer('more','Ney')">Ney</button>
-      <div class="answer" id="more"></div>
-    </div>
+<div class="question">
+<h3>Who loves whom more?</h3>
+<button onclick="answer('more')">Annaya</button>
+<button class="soft-button" onclick="answer('more')">Ney</button>
+<div class="answer" id="more"></div>
+</div>
 
-    <div class="question">
-      <h3>Still want to be my best friend?</h3>
-      <button onclick="answer('forever','YES')">YES!</button>
-      <button class="soft-button" onclick="answer('forever','Of course')">Of course!</button>
-      <div class="answer" id="forever"></div>
-    </div>
-  </div>
+<div class="question">
+<h3>Still want to be my best friend?</h3>
+<button onclick="answer('forever')">YES!</button>
+<button class="soft-button" onclick="answer('forever')">Of course!</button>
+<div class="answer" id="forever"></div>
+</div>
+</div>
 </section>
 
-<!-- LETTERS -->
 <section class="pink-section" id="letters">
-  <div class="container">
-    <p class="eyebrow">Open whenever you need it</p>
-    <h2>Little letters for you ♡</h2>
+<div class="container">
+<p class="eyebrow">Open whenever you need it</p>
+<h2>Little letters for you ♡</h2>
 
-    <button onclick="toggleLetter('letter1')">Open when you're sad</button>
-    <div class="letter" id="letter1">
-      <h3>Hey, my Annaya ♡</h3>
-      <p>
-        I know not every day will be easy. But please remember
-        that you don't have to handle everything alone.
-        You can always come to me.
-      </p>
-      <p>
-        You can call me and cry, shout, tell me everything
-        and then come back and give me a huggie.
-        I'll be here.
-      </p>
-    </div>
+<button onclick="toggleLetter('letter1')">Open when you're sad</button>
+<div class="letter" id="letter1">
+<h3>Hey, my Annaya ♡</h3>
+<p>I know not every day will be easy. But please remember that you don't have to handle everything alone. You can always come to me.</p>
+<p>You can call me and cry, shout, tell me everything and then come back and give me a huggie. I'll be here.</p>
+</div>
 
-    <button class="soft-button" onclick="toggleLetter('letter2')">Open when you doubt yourself</button>
-    <div class="letter" id="letter2">
-      <h3>A little reminder ♡</h3>
-      <p>
-        You are capable. You are kind. You are enough.
-        You don't need to prove your worth to everybody.
-        I hope one day you see yourself the way I see you.
-      </p>
-    </div>
+<button class="soft-button" onclick="toggleLetter('letter2')">Open when you doubt yourself</button>
+<div class="letter" id="letter2">
+<h3>A little reminder ♡</h3>
+<p>You are capable. You are kind. You are enough. You don't need to prove your worth to everybody. I hope one day you see yourself the way I see you.</p>
+</div>
 
-    <button onclick="toggleLetter('letter3')">Open when you miss me</button>
-    <div class="letter" id="letter3">
-      <h3>NEYYYY is here 😂</h3>
-      <p>
-        Come find me, call me, disturb me, tell me the latest
-        hot tea. Don't even think twice.
-        You know where to find your favourite nuisance.
-      </p>
-    </div>
-  </div>
+<button onclick="toggleLetter('letter3')">Open when you miss me</button>
+<div class="letter" id="letter3">
+<h3>NEYYYY is here 😂</h3>
+<p>Come find me, call me, disturb me, tell me the latest hot tea. Don't even think twice. You know where to find your favourite nuisance.</p>
+</div>
+</div>
 </section>
 
-<!-- PROMISE -->
 <section>
-  <div class="container">
-    <p class="eyebrow">One thing I want you to remember</p>
-    <h2>My little promise to you</h2>
-
-    <div class="promise">
-      <p>
-        You are my everyday chaos. Without you running to me,
-        teasing me or randomly disturbing my day, something
-        just feels incomplete.
-      </p>
-      <p>
-        I want to see you achieve everything you dream of.
-        I want to be there for your happy moments and your
-        difficult ones too.
-      </p>
-      <p>
-        I can already imagine you as my bridesmaid and my
-        future kids' favourite aunt, if you wish. ♡
-      </p>
-      <p>
-        Thank you for tolerating me and for having me in your life.
-        I hope you know you can always run to me.
-      </p>
-    </div>
-  </div>
+<div class="container">
+<p class="eyebrow">One thing I want you to remember</p>
+<h2>My little promise to you</h2>
+<div class="promise">
+<p>You are my everyday chaos. Without you running to me, teasing me or randomly disturbing my day, something just feels incomplete.</p>
+<p>I want to see you achieve everything you dream of. I want to be there for your happy moments and your difficult ones too.</p>
+<p>I can already imagine you as my bridesmaid and my future kids' favourite aunt, if you wish. ♡</p>
+<p>Thank you for tolerating me and for having me in your life. I hope you know you can always run to me.</p>
+</div>
+</div>
 </section>
 
-<!-- FINAL BIRTHDAY MESSAGE -->
 <section class="final-section">
-  <div class="container">
-    <p class="eyebrow">Before your special day arrives...</p>
-    <h1>Advance Happy Birthday, Annayaaaa! ♡</h1>
-
-    <p>
-      My cute troublemaker, my chaos, my kanmani.
-    </p>
-
-    <p>
-      I wish you all the happiness, love, peace and success
-      this world can give you. May all the things you quietly
-      wish for find their way to you.
-    </p>
-
-    <p>
-      Keep being bold. Keep being kind. Keep being that
-      excited girl who makes every ordinary day a little
-      more interesting.
-    </p>
-
-    <p>
-      And whatever happens, remember:
-      your Ney is always here.
-    </p>
-
-    <h2>Love you moreeeee! 💗</h2>
-
-    <button onclick="celebrate()">One last surprise ♡</button>
-    <p id="finalSurprise"></p>
-  </div>
+<div class="container">
+<p class="eyebrow">Before your special day arrives...</p>
+<h1>Advance Happy Birthday, Annayaaaa! ♡</h1>
+<p>My cute troublemaker, my chaos, my kanmani.</p>
+<p>I wish you all the happiness, love, peace and success this world can give you. May all the things you quietly wish for find their way to you.</p>
+<p>Keep being bold. Keep being kind. Keep being that excited girl who makes every ordinary day a little more interesting.</p>
+<p>And whatever happens, remember: your Ney is always here.</p>
+<h2>Love you moreeeee! 💗</h2>
+<button onclick="celebrate()">One last surprise ♡</button>
+<p id="finalSurprise"></p>
+</div>
 </section>
 
 <footer>
-  Made with lots of love, chaos and huggies ♡
-  <br>
-  From your Ney.
+Made with lots of love, chaos and huggies ♡<br>
+From your Ney.
 </footer>
 
 <script>
-function startSurprise() {
-  document.getElementById('story').scrollIntoView({
-    behavior: 'smooth'
-  });
-  hearts();
+function startSurprise(){
+ document.getElementById('story').scrollIntoView({behavior:'smooth'});
+ hearts();
 }
 
-function answer(id, choice) {
-  const messages = {
-    love: "I LOVE YOU MOREEEEE! ♡",
-    hate: "Nice try. I KNOW YOU LOVE ME MORE! 😂",
-    dramatic: "Both of us. No further discussion. 😭",
-    trouble: "ANNAYA. CASE CLOSED. 😂",
-    more: "NEY LOVES ANNAYA MORE. Obviously!",
-    forever: "LIFETIME BEST FRIENDSHIP SUBSCRIPTION ACTIVATED! ♡"
-  };
-
-  document.getElementById(id).textContent = messages[id];
-  hearts();
+function answer(id){
+ const messages={
+  love:"I LOVE YOU MOREEEEE! ♡",
+  hate:"Nice try. I KNOW YOU LOVE ME MORE! 😂",
+  dramatic:"Both of us. No further discussion. 😭",
+  trouble:"ANNAYA. CASE CLOSED. 😂",
+  more:"NEY LOVES ANNAYA MORE. Obviously!",
+  forever:"LIFETIME BEST FRIENDSHIP SUBSCRIPTION ACTIVATED! ♡"
+ };
+ document.getElementById(id).textContent=messages[id];
+ hearts();
 }
 
-function toggleLetter(id) {
-  document.getElementById(id).classList.toggle('show');
+function toggleLetter(id){
+ document.getElementById(id).classList.toggle('show');
 }
 
-function hearts() {
-  const symbols = ['♡', '💗', '💕', '🎀'];
-
-  for (let i = 0; i < 12; i++) {
-    const heart = document.createElement('div');
-    heart.className = 'heart';
-    heart.textContent = symbols[Math.floor(Math.random() * symbols.length)];
-    heart.style.left = Math.random() * 100 + 'vw';
-    heart.style.fontSize = (18 + Math.random() * 20) + 'px';
-    document.body.appendChild(heart);
-
-    setTimeout(() => heart.remove(), 4000);
-  }
+function hearts(){
+ const symbols=['♡','💗','💕','🎀'];
+ for(let i=0;i<12;i++){
+  const heart=document.createElement('div');
+  heart.className='heart';
+  heart.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  heart.style.left=Math.random()*100+'vw';
+  heart.style.fontSize=(18+Math.random()*20)+'px';
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),4000);
+ }
 }
 
-function celebrate() {
-  document.getElementById('finalSurprise').textContent =
-    "SURPRISEEEE! You are stuck with me forever, Annayaaaa! Love you, kanmani! ♡";
-
-  hearts();
+function celebrate(){
+ document.getElementById('finalSurprise').textContent=
+ "SURPRISEEEE! You are stuck with me forever, Annayaaaa! Love you, kanmani! ♡";
+ hearts();
 }
 </script>
 
