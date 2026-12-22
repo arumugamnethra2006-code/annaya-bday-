@@ -1,0 +1,860 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Annayaaaa ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #f4b8c8;
+  --light: #fff4f5;
+  --cream: #fffaf2;
+  --rose: #c96f8b;
+  --dark: #674553;
+  --lavender: #e8ddf5;
+  --green: #dcebdc;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--cream);
+  color: var(--dark);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+button, a { font: inherit; }
+
+button { cursor: pointer; }
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255,250,242,.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #f0dce2;
+  padding: 13px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  color: var(--rose);
+}
+
+nav a {
+  color: var(--dark);
+  text-decoration: none;
+  font-size: 12px;
+  margin-left: 17px;
+}
+
+nav a:hover { color: var(--rose); }
+
+section {
+  padding: 85px 8%;
+  scroll-margin-top: 65px;
+}
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    radial-gradient(circle at 15% 20%, #f9dce5 0, transparent 25%),
+    radial-gradient(circle at 85% 80%, #e9e0f5 0, transparent 25%),
+    var(--light);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "♡";
+  position: absolute;
+  top: 12%;
+  left: 10%;
+  font-size: 65px;
+  color: #e7a9bb;
+  transform: rotate(-20deg);
+}
+
+.hero::after {
+  content: "✿";
+  position: absolute;
+  bottom: 12%;
+  right: 10%;
+  font-size: 65px;
+  color: #d7bce9;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 11px;
+  color: var(--rose);
+  margin-bottom: 20px;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 9vw, 88px);
+  line-height: 1.12;
+  color: #b85f7d;
+}
+
+.hero p {
+  max-width: 490px;
+  line-height: 1.9;
+  margin: 23px auto;
+  font-size: 15px;
+}
+
+.primary-btn, .soft-btn {
+  border: none;
+  border-radius: 40px;
+  padding: 14px 25px;
+  background: var(--rose);
+  color: white;
+  transition: .25s;
+  box-shadow: 0 6px 18px #c96f8b30;
+}
+
+.primary-btn:hover, .soft-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 20px #c96f8b45;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.section-heading h2 {
+  font-size: clamp(32px, 5vw, 48px);
+  color: #b85f7d;
+  margin-bottom: 12px;
+}
+
+.section-heading p {
+  color: #987985;
+  font-size: 14px;
+}
+
+.story { background: var(--cream); }
+
+.paper {
+  max-width: 780px;
+  margin: auto;
+  padding: 35px;
+  background: white;
+  border: 1px solid #f2dce3;
+  border-radius: 8px 25px 8px 25px;
+  box-shadow: 0 10px 35px #a56d7b12;
+  line-height: 2;
+  transform: rotate(-.4deg);
+}
+
+.paper p + p { margin-top: 16px; }
+
+.chaos {
+  background: #fff0f3;
+}
+
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  max-width: 950px;
+  margin: auto;
+}
+
+.memory-card {
+  background: white;
+  padding: 14px;
+  border-radius: 7px;
+  box-shadow: 0 8px 22px #a56d7b15;
+  transform: rotate(-1deg);
+  transition: .25s;
+}
+
+.memory-card:nth-child(2) { transform: rotate(1.5deg); }
+.memory-card:nth-child(3) { transform: rotate(-1.5deg); }
+
+.memory-card:hover {
+  transform: translateY(-6px) rotate(0);
+}
+
+.photo-placeholder {
+  min-height: 190px;
+  background: linear-gradient(135deg, #f8dce6, #eee3f6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  color: #a56c82;
+  padding: 15px;
+  gap: 9px;
+  font-size: 13px;
+}
+
+.photo-placeholder span { font-size: 32px; }
+
+.memory-card p {
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  padding: 13px 5px 5px;
+  font-size: 16px;
+}
+
+.chaos-box {
+  max-width: 780px;
+  margin: auto;
+  background: white;
+  border-radius: 25px;
+  padding: 32px;
+  text-align: center;
+  line-height: 1.9;
+  border: 1px solid #f0d9e1;
+}
+
+.chaos-box h3 {
+  font-size: 25px;
+  color: var(--rose);
+  margin-bottom: 15px;
+}
+
+.highlight {
+  color: #b85f7d;
+  font-weight: 700;
+}
+
+.little-things { background: #fbf7ff; }
+
+.love-list {
+  max-width: 750px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.love-item {
+  background: white;
+  border: 1px solid #eee1f3;
+  padding: 20px;
+  border-radius: 15px;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.love-item span {
+  display: block;
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.interactive { background: #fff1f4; }
+
+.game-card {
+  max-width: 700px;
+  margin: 0 auto 25px;
+  background: white;
+  border-radius: 22px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 7px 25px #b8798912;
+}
+
+.game-card h3 {
+  font-size: 25px;
+  margin-bottom: 18px;
+  color: #b85f7d;
+}
+
+.game-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.soft-btn {
+  background: #f6dce5;
+  color: #855367;
+  box-shadow: none;
+  margin: 4px;
+}
+
+.answer {
+  display: none;
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 14px;
+  background: #fff1f5;
+  color: #a84f70;
+  line-height: 1.8;
+  animation: appear .35s ease;
+  font-weight: 600;
+}
+
+.answer.show { display: block; }
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.letters { background: #fffaf2; }
+
+.letter-grid {
+  max-width: 850px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.letter {
+  background: #fff;
+  border: 1px solid #f0dce2;
+  border-radius: 18px;
+  padding: 24px;
+  text-align: center;
+}
+
+.letter h3 {
+  font-size: 21px;
+  color: var(--rose);
+  margin-bottom: 14px;
+}
+
+.letter .soft-btn { margin-top: 8px; }
+
+.letter-content {
+  display: none;
+  margin-top: 17px;
+  line-height: 1.9;
+  font-size: 14px;
+  text-align: left;
+}
+
+.letter-content.show { display: block; }
+
+.promise {
+  background: #eee7f8;
+  text-align: center;
+}
+
+.promise-content {
+  max-width: 720px;
+  margin: auto;
+  line-height: 2.1;
+  font-size: 16px;
+}
+
+.promise-content h2 {
+  font-size: 40px;
+  color: #986b9e;
+  margin-bottom: 25px;
+}
+
+.final {
+  text-align: center;
+  background:
+    radial-gradient(circle at 10% 20%, #f8dce6, transparent 30%),
+    radial-gradient(circle at 90% 80%, #e8ddf5, transparent 30%),
+    #fff8f4;
+  padding: 100px 8%;
+}
+
+.final h2 {
+  color: #b85f7d;
+  font-size: clamp(40px, 7vw, 68px);
+  margin-bottom: 20px;
+}
+
+.final p {
+  max-width: 650px;
+  margin: 12px auto;
+  line-height: 2;
+}
+
+.signature {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  color: var(--rose);
+  margin-top: 30px !important;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  background: #fff1f4;
+  font-size: 12px;
+  color: #987985;
+}
+
+.heart {
+  position: fixed;
+  pointer-events: none;
+  z-index: 100;
+  animation: floatUp 2s ease-out forwards;
+}
+
+@keyframes floatUp {
+  to { transform: translateY(-130px) rotate(30deg); opacity: 0; }
+}
+
+@media (max-width: 700px) {
+  nav { padding: 12px 4%; }
+  nav a { font-size: 11px; margin-left: 8px; }
+  .memory-grid { grid-template-columns: 1fr 1fr; }
+  .love-list, .letter-grid { grid-template-columns: 1fr; }
+  section { padding: 65px 6%; }
+  .paper { padding: 23px; }
+  .photo-placeholder { min-height: 140px; }
+}
+
+@media (max-width: 420px) {
+  .memory-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">for annayaaaa ♡</div>
+  <div>
+    <a href="#story">Our Story</a>
+    <a href="#memories">Memories</a>
+    <a href="#games">Fun</a>
+  </div>
+</nav>
+
+<!-- WELCOME -->
+<section class="hero" id="home">
+  <div class="eyebrow">a little something made with love</div>
+  <h1>Heyyyyy,<br>Annayaaaa! ♡</h1>
+  <p>
+    Your Ney has made a tiny little corner of the internet
+    just for you. A place filled with our memories,
+    our madness, and all the things I don't say enough.
+  </p>
+  <button class="primary-btn" onclick="startSurprise()">
+    Open your little surprise ♡
+  </button>
+  <p style="font-size:12px;color:#b77a8c;">made especially for you, my kanmani</p>
+</section>
+
+<!-- OUR STORY -->
+<section class="story" id="story">
+  <div class="section-heading">
+    <div class="eyebrow">chapter one</div>
+    <h2>How did we get here?</h2>
+    <p>From RRC duties to a friendship I never expected.</p>
+  </div>
+
+  <div class="paper">
+    <p>
+      Who would have thought that RRC would give me someone
+      this special?
+    </p>
+    <p>
+      We started with club activities, helping each other,
+      planning things and running around. Slowly, from all
+      those little responsibilities, we became a team —
+      president and vice-president, planning everything together.
+    </p>
+    <p>
+      At first, I thought we would just be close because of
+      club work. I never imagined that you would become such
+      an important part of my everyday life.
+    </p>
+    <p>
+      You were always so open. I felt I could come to you
+      for help, talk to you, and just be myself around you.
+      And somewhere along the way, our friendship became
+      much bigger than the club.
+    </p>
+    <p class="highlight">
+      And now, look at us. My cute troublemaker, my chaos,
+      my Annayaaaa, my kanmani. ♡
+    </p>
+  </div>
+</section>
+
+<!-- CHAOS -->
+<section class="chaos">
+  <div class="section-heading">
+    <div class="eyebrow">chapter two</div>
+    <h2>Certified partners in chaos</h2>
+    <p>Our friendship deserves its own comedy show.</p>
+  </div>
+
+  <div class="chaos-box">
+    <h3>The legendary staircase incident 😭</h3>
+    <p>
+      Two knee-pain patients running around for club work.
+      As if that wasn't enough, one day while climbing the
+      stairs quickly, you pulled me along with you.
+    </p>
+    <p style="margin:15px 0;color:#b85f7d;font-weight:700;">
+      "Saravanan mutti valikithu enala era mudiyathu!"
+    </p>
+    <p>
+      Both of us in pain, still trying to get things done.
+      Honestly, who needs a normal friendship when we have this?
+    </p>
+    <br>
+    <h3>And then comes the in-charge meeting...</h3>
+    <p>
+      Especially when you miss something or do something
+      funny and everyone starts smiling. We try to control
+      ourselves, but somehow we always end up laughing.
+    </p>
+    <br>
+    <p>
+      Every club activity has its own joke, its own gossip,
+      and of course, our <span class="highlight">hot tea freshly served ☕</span>.
+    </p>
+    <p style="margin-top:15px;">
+      We are jammed. And I wouldn't have it any other way.
+    </p>
+  </div>
+</section>
+
+<!-- MEMORIES -->
+<section id="memories">
+  <div class="section-heading">
+    <div class="eyebrow">chapter three</div>
+    <h2>Little moments, big memories</h2>
+    <p>Some memories deserve a permanent place here.</p>
+  </div>
+
+  <div class="memory-grid">
+    <div class="memory-card">
+      <div class="photo-placeholder">
+        <span>📸</span>
+        Your first club activity photo
+        <small>Add your coat-suit picture later</small>
+      </div>
+      <p>Our first coat-suit memories ♡</p>
+    </div>
+
+    <div class="memory-card">
+      <div class="photo-placeholder">
+        <span>🎀</span>
+        Add your favourite photo
+        <small>A little memory to keep</small>
+      </div>
+      <p>The ribbon moment</p>
+    </div>
+
+    <div class="memory-card">
+      <div class="photo-placeholder">
+        <span>💗</span>
+        Add a silly picture
+        <small>Because we are never normal</small>
+      </div>
+      <p>Our everyday madness</p>
+    </div>
+  </div>
+
+  <div class="paper" style="margin-top:35px;">
+    <p>
+      I still remember our first club activity in those coat
+      suits, clicking pictures together. I would happily
+      relive that moment.
+    </p>
+    <p>
+      I also remember you tying that ribbon on my shirt
+      and helping me. I had moved from another club, but
+      you never made me feel like I didn't belong.
+    </p>
+    <p class="highlight">
+      Thank you for making a new place feel like mine.
+    </p>
+  </div>
+</section>
+
+<!-- THINGS I WANT YOU TO KNOW -->
+<section class="little-things">
+  <div class="section-heading">
+    <div class="eyebrow">a little appreciation</div>
+    <h2>Things I want you to know</h2>
+    <p>In case I don't tell you these things often enough.</p>
+  </div>
+
+  <div class="love-list">
+    <div class="love-item"><span>🌷</span>Your kindness, even towards people you barely know.</div>
+    <div class="love-item"><span>🫂</span>The way you comfort people and make them feel safe.</div>
+    <div class="love-item"><span>✨</span>Your energy. You somehow have full energy every single day!</div>
+    <div class="love-item"><span>💗</span>Your bold attitude and the soft heart behind it.</div>
+    <div class="love-item"><span>🎀</span>The excited little girl in you whenever you see your favourite thing.</div>
+    <div class="love-item"><span>😂</span>The way you make me laugh even on days when I don't feel like smiling.</div>
+    <div class="love-item"><span>💋</span>Your hugs, kisses and all the little ways you comfort me.</div>
+    <div class="love-item"><span>🦋</span>The fact that you are simply yourself. You don't have to be anyone else.</div>
+  </div>
+
+  <div class="paper" style="margin-top:30px;">
+    <p class="highlight">
+      And one thing I really wish you would understand:
+    </p>
+    <p>
+      You are already enough, Annaya. You don't have to keep
+      proving to everyone that you can do things. You don't
+      have to be perfect all the time. I hope you see yourself
+      with the same kindness you give everyone else.
+    </p>
+  </div>
+</section>
+
+<!-- INTERACTIVE QUESTIONS -->
+<section class="interactive" id="games">
+  <div class="section-heading">
+    <div class="eyebrow">important questions only</div>
+    <h2>Let's settle a few things</h2>
+    <p>Think carefully before you click, Annayaaaa. 😂</p>
+  </div>
+
+  <div class="game-card">
+    <h3>Do you love me? 💗</h3>
+    <div class="game-buttons">
+      <button class="soft-btn" onclick="answer('love','Obviously YES! ❤️')">Obviously YES!</button>
+      <button class="soft-btn" onclick="answer('love','I love you more. You cannot win this argument. Case closed. Come give me a huggie! 🫂')">No 🙄</button>
+    </div>
+    <div class="answer" id="love"></div>
+  </div>
+
+  <div class="game-card">
+    <h3>How much do you hate me? 😌</h3>
+    <div class="game-buttons">
+      <button class="soft-btn" onclick="answer('hate','I LOVE YOU MORE! Nice try, Annaya. You are stuck with me forever. 😂❤️')">SO MUCH 🙄</button>
+      <button class="soft-btn" onclick="answer('hate','I knew it. But I still love you more. END OF DISCUSSION. 💗')">Not at all!</button>
+    </div>
+    <div class="answer" id="hate"></div>
+  </div>
+
+  <div class="game-card">
+    <h3>Who is more dramatic? 🎭</h3>
+    <div class="game-buttons">
+      <button class="soft-btn" onclick="answer('drama','Both of us. No further investigation required. 😭')">Me</button>
+      <button class="soft-btn" onclick="answer('drama','Both of us. We are equally guilty. 😂')">You</button>
+    </div>
+    <div class="answer" id="drama"></div>
+  </div>
+
+  <div class="game-card">
+    <h3>Who starts the trouble? 👀</h3>
+    <div class="game-buttons">
+      <button class="soft-btn" onclick="answer('trouble','Annaya AND Ney. A dangerous combination. 😂')">Annaya</button>
+      <button class="soft-btn" onclick="answer('trouble','Annaya AND Ney. We are a team, unfortunately. 😭')">Ney</button>
+    </div>
+    <div class="answer" id="trouble"></div>
+  </div>
+
+  <div class="game-card">
+    <h3>Who loves whom more? 💌</h3>
+    <button class="primary-btn" onclick="answer('winner','NEY. END OF DISCUSSION. No appeals. No arguments. I WIN. ❤️')">Find out!</button>
+    <div class="answer" id="winner"></div>
+  </div>
+
+  <div class="game-card">
+    <h3>One last question...</h3>
+    <p style="margin-bottom:15px;">Do you still want to be my best friend?</p>
+    <button class="primary-btn" onclick="answer('bestfriend','GOOD. Because I have not finished troubling you yet. You have a lifetime subscription. No cancellation, no refund. ♡')">YESSSS ❤️</button>
+    <div class="answer" id="bestfriend"></div>
+  </div>
+</section>
+
+<!-- OPEN WHEN LETTERS -->
+<section class="letters">
+  <div class="section-heading">
+    <div class="eyebrow">little letters for you</div>
+    <h2>Open when...</h2>
+    <p>Whenever you need a little reminder from your Ney.</p>
+  </div>
+
+  <div class="letter-grid">
+
+    <div class="letter">
+      <h3>Open when you're having a bad day 🌧️</h3>
+      <p>For the days that feel a little too heavy.</p>
+      <button class="soft-btn" onclick="toggleLetter('letter1')">Open my letter ♡</button>
+      <div class="letter-content" id="letter1">
+        Hey Annaya, I wish I could make everything feel
+        lighter for you. But please remember that you
+        don't have to handle everything alone. Call me,
+        talk to me, cry if you want. I'll be here.
+        And if words don't help, I'll just give you a
+        big huggie. 🫂
+      </div>
+    </div>
+
+    <div class="letter">
+      <h3>Open when you doubt yourself 🦋</h3>
+      <p>For the moments you forget how wonderful you are.</p>
+      <button class="soft-btn" onclick="toggleLetter('letter2')">Open my letter ♡</button>
+      <div class="letter-content" id="letter2">
+        You are enough, okay? You don't need to prove
+        yourself to everyone. I see how much you care,
+        how much you try and how much kindness you carry.
+        Please give yourself the same love you give others.
+      </div>
+    </div>
+
+    <div class="letter">
+      <h3>Open when you miss me 💌</h3>
+      <p>For when your favourite person isn't around.</p>
+      <button class="soft-btn" onclick="toggleLetter('letter3')">Open my letter ♡</button>
+      <div class="letter-content" id="letter3">
+        What do you mean you miss me? Call me then!
+        I am only one call away. Tell me your gossip,
+        your hot tea, your random thoughts, everything.
+        I want to hear it all. 😂❤️
+      </div>
+    </div>
+
+    <div class="letter">
+      <h3>Open when you need a hug 🫂</h3>
+      <p>A virtual hug from your Ney.</p>
+      <button class="soft-btn" onclick="toggleLetter('letter4')">Open my letter ♡</button>
+      <div class="letter-content" id="letter4">
+        Come hereeeee. Big tight huggie!
+        No questions, no explanations needed.
+        Just stay here for a little while.
+        I am always your safe place too. 💗
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROMISE -->
+<section class="promise">
+  <div class="promise-content">
+    <div class="eyebrow">something I promise</div>
+    <h2>Always, okay?</h2>
+    <p>
+      I want you to know that you can always run to me.
+      You can call me and cry. You can shout, you can tell
+      me everything, and then come back and give me a huggie.
+    </p>
+    <p>
+      I want to see you happy, achieve everything you wish
+      for, and experience all the beautiful things life has
+      waiting for you.
+    </p>
+    <p>
+      I imagine you beside me for all the big moments too —
+      as my bridesmaid, and maybe my kids' favourite aunt,
+      if you wish to be. ♡
+    </p>
+    <p>
+      Thank you for tolerating me and for having me in your life.
+      You have a very important place in mine.
+    </p>
+    <p class="highlight">You will always have your Ney.</p>
+  </div>
+</section>
+
+<!-- BIRTHDAY ENDING -->
+<section class="final">
+  <div class="eyebrow">and finally...</div>
+  <h2>Happy Birthday,<br>Annayaaaa! 🎂</h2>
+  <p>
+    I wish you all the happiness, love, success and little
+    moments that make your heart feel full.
+  </p>
+  <p>
+    I hope this year gives you everything you have been
+    quietly wishing for. I hope you laugh a little louder,
+    smile a little more, and never forget how loved you are.
+  </p>
+  <p>
+    Thank you for being my everyday chaos. Without you
+    running to me, teasing me, hugging me and making me
+    laugh, something about my day would always feel missing.
+  </p>
+  <p>
+    I love you so much, my cute troublemaker.
+    And yes, I love you more. Don't argue.
+  </p>
+  <p class="signature">Forever your Neyyyyy ♡</p>
+  <p style="font-size:13px;">P.S. Your knee pain partner is still waiting for our next adventure. 😂</p>
+  <button class="primary-btn" style="margin-top:25px;" onclick="celebrate()">
+    One more huggie! 💗
+  </button>
+</section>
+
+<footer>
+  Made with lots of love, laughter and a little bit of chaos.
+  <br>Only for Annayaaaa ♡
+</footer>
+
+<script>
+function startSurprise() {
+  document.getElementById('story').scrollIntoView({ behavior: 'smooth' });
+  hearts();
+}
+
+function answer(id, message) {
+  const box = document.getElementById(id);
+  box.textContent = message;
+  box.classList.add('show');
+  hearts();
+}
+
+function toggleLetter(id) {
+  const letter = document.getElementById(id);
+  letter.classList.toggle('show');
+  hearts();
+}
+
+function hearts() {
+  const symbols = ['♡', '💗', '💕', '✨'];
+  for (let i = 0; i < 7; i++) {
+    const heart = document.createElement('span');
+    heart.className = 'heart';
+    heart.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+    heart.style.left = Math.random() * 95 + 'vw';
+    heart.style.top = (65 + Math.random() * 25) + 'vh';
+    heart.style.fontSize = (16 + Math.random() * 20) + 'px';
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 2100);
+  }
+}
+
+function celebrate() {
+  hearts();
+  alert('BIGGEST HUGGIEEE FOR ANNAYAAAA! ❤️');
+}
+</script>
+
+</body>
+</html>
